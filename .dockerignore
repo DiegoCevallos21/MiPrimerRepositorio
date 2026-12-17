@@ -1,0 +1,16 @@
+**/bin
+**/obj
+**/.vs
+**/.vscode
+**/.git
+**/.gitignore
+**/*.user
+**/*.suo
+**/Dockerfile*
+**/.dockerignore
+**/docker-compose*
+**/node_modules
+**/secrets.dev.yaml
+**/values.dev.yaml
+LICENSE
+README.md
